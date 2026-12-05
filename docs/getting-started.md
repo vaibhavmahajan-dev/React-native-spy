@@ -4,20 +4,20 @@ This guide takes you from a fresh clone to a connected React Native app, step by
 
 ## 1. Prerequisites
 
-- **Node.js 18+** (check with `node -v`)
-- **npm** (ships with Node) or your preferred package manager
+- **Node.js 22.12 or later** (CI uses Node.js 24 LTS)
+- **npm** (ships with Node.js)
 - A **React Native** app to debug (bare RN or Expo both work)
 - The machine running React Native Spy and the device/simulator must be on the **same network** when debugging a physical device
 
 ## 2. Install dependencies
 
 ```bash
-git clone <your-repo-url> react-native-spy
+git clone https://github.com/vaibhavmahajan-dev/React-native-spy.git react-native-spy
 cd react-native-spy
-npm install
+npm ci
 ```
 
-`npm install` also runs the `postinstall` script (`electron-builder install-app-deps`), which prepares native Electron dependencies. On a clean machine this can take a minute.
+`npm ci` also runs the `postinstall` script (`electron-builder install-app-deps`), which prepares native Electron dependencies. On a clean machine this can take a minute.
 
 ## 3. Run in development mode
 

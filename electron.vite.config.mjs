@@ -30,6 +30,7 @@ export default defineConfig({
     root: resolve(__dirname, 'src/renderer'),
     build: {
       outDir: resolve(__dirname, 'out/renderer'),
+      license: { fileName: 'THIRD_PARTY_LICENSES.txt' },
       rollupOptions: {
         input: {
           index: resolve(__dirname, 'src/renderer/index.html'),

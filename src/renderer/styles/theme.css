@@ -90,12 +90,6 @@
   --overlay: rgba(0, 0, 0, 0.65);
   --overlay-soft: rgba(0, 0, 0, 0.5);
 
-  /* ─── Brand mark ─── */
-  /* Logo.jsx had these baked in as hex, so the logo ignored the theme. */
-  --logo-body: #a78bfa;
-  --logo-outline: #ffffff;
-  --logo-lens-bg: #0a0a0c;
-  --logo-lens-ring: #22c55e;
 
   /* ─── Typography ─── */
   --font-ui: -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, 'Helvetica Neue', Arial, sans-serif;

@@ -4,6 +4,7 @@ import { app, BrowserWindow, dialog, ipcMain, shell } from 'electron'
 import { join, isAbsolute, resolve } from 'path'
 import { execFile } from 'child_process'
 import { electronApp, optimizer, is } from '@electron-toolkit/utils'
+import appIcon from '../../build/icon.png?asset'
 import {
   startRnspyServer,
   stopRnspyServer,
@@ -45,6 +46,7 @@ function createWindow() {
     minHeight: 600,
     show: false,
     title: 'React Native Spy',
+    icon: appIcon,
     titleBarStyle: 'hiddenInset',
     trafficLightPosition: { x: 14, y: 14 },
     backgroundColor: '#0a0a0c',
@@ -254,6 +256,7 @@ ipcMain.handle('rnspy:open-in-editor', async (_event, { file, line, column, proj
 
 app.whenReady().then(() => {
   electronApp.setAppUserModelId('com.rnspy.devtools')
+  if (is.dev) app.dock?.setIcon(appIcon)
 
   app.on('browser-window-created', (_, window) => {
     optimizer.watchWindowShortcuts(window)

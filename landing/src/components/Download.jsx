@@ -14,9 +14,9 @@ import './Download.css'
 
 const PLATFORM_ICONS = { Apple, Monitor, Terminal }
 
-const BUILD = `git clone ${PRODUCT.repo}
+const BUILD = `git clone ${PRODUCT.repo} react-native-spy
 cd react-native-spy
-npm install
+npm ci
 npm run dev            # hot-reload development
 npm run build:mac      # or build:win / build:linux`
 
@@ -63,8 +63,8 @@ export default function Download() {
             </div>
 
             <p className="download__note">
-              Requires Node 18+. Version {PRODUCT.version} · {PRODUCT.license} license · auto-updates via
-              GitHub Releases.
+              Building from source requires Node.js 22.12 or later. Version {PRODUCT.version} ·{' '}
+              {PRODUCT.license} license · auto-updates via GitHub Releases.
             </p>
           </div>
         </Reveal>

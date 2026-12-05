@@ -13,7 +13,7 @@ export const PRODUCT = {
   port: 8097,
   // Matches the publish block in electron-builder.yml, which is where
   // electron-updater looks for new versions.
-  repo: 'https://github.com/Vaibhav-S-Mahajan/React-native-spy'
+  repo: 'https://github.com/vaibhavmahajan-dev/React-native-spy'
 }
 
 // Headline numbers. Each is a real constant from the codebase, not marketing math.
@@ -134,7 +134,7 @@ export const SETUP_STEPS = [
     n: '01',
     title: 'Start the desktop app',
     body: 'The WebSocket server comes up automatically on port 8097, bound to 0.0.0.0 so physical devices on your LAN can reach it. The header shows a live status pill.',
-    code: `npm install
+    code: `npm ci
 npm run dev`,
     lang: 'bash'
   },

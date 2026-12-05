@@ -2,6 +2,19 @@
   "name": "react-native-spy",
   "version": "0.2.0",
   "description": "React Native Spy — Remote debugger for React Native applications",
+  "license": "MIT",
+  "author": "Vaibhav Mahajan",
+  "homepage": "https://vaibhavmahajan-dev.github.io/React-native-spy/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/vaibhavmahajan-dev/React-native-spy.git"
+  },
+  "bugs": {
+    "url": "https://github.com/vaibhavmahajan-dev/React-native-spy/issues"
+  },
+  "engines": {
+    "node": ">=22.12.0"
+  },
   "main": "./out/main/index.js",
   "scripts": {
     "dev": "electron-vite dev",
@@ -12,7 +25,7 @@
     "build:mac": "electron-vite build && electron-builder --mac",
     "build:win": "electron-vite build && electron-builder --win",
     "build:linux": "electron-vite build && electron-builder --linux",
-    "build:unpack": "electron-vite build && electron-builder --dir",
+    "build:unpack": "electron-vite build && electron-builder --dir --publish never",
     "push:patch": "npm version patch && git push && git push --tags",
     "push:minor": "npm version minor && git push && git push --tags",
     "push:major": "npm version major && git push && git push --tags"

@@ -12,11 +12,11 @@ name: Deploy landing page
 on:
   push:
     branches: [main]
-    # Only rebuild when the site or this workflow changes. A change to the
-    # Electron app cannot affect the published output.
+    # Rebuild when the site, workflow, or shared Node version changes.
     paths:
       - 'landing/**'
       - '.github/workflows/pages.yml'
+      - '.nvmrc'
   workflow_dispatch:
 
 permissions:
@@ -42,7 +42,7 @@ jobs:
       - name: Setup Node
         uses: actions/setup-node@v4
         with:
-          node-version: 20
+          node-version-file: .nvmrc
           cache: npm
           cache-dependency-path: landing/package-lock.json
 

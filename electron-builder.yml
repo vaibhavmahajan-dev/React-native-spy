@@ -10,6 +10,7 @@ directories:
 # `electron-updater`, so they are required at runtime.
 files:
   - out/**/*
+  - '!out/renderer/THIRD_PARTY_LICENSES.txt'
   - package.json
   - "!**/.vscode/*"
   - "!src/*"
@@ -19,10 +20,17 @@ files:
   - "!{.env,.env.*,.npmrc,pnpm-lock.yaml,package-lock.json}"
   - "!{*.md,.history,.qwen,.claude,.codegraph}"
 
+extraResources:
+  - LICENSE
+  - from: out/renderer/THIRD_PARTY_LICENSES.txt
+    to: THIRD_PARTY_LICENSES.txt
+  - from: node_modules/tailwindcss/LICENSE
+    to: TAILWINDCSS_LICENSE.txt
+
 # electron-updater reads this to know where to look for new versions.
 publish:
   provider: github
-  owner: Vaibhav-S-Mahajan
+  owner: vaibhavmahajan-dev
   repo: React-native-spy
   # The draft release is created by `draft-release.yml` when a tag is pushed.
   # Once the user publishes that draft, this workflow uploads artifacts into the

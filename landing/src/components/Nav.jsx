@@ -88,7 +88,7 @@ export default function Nav() {
     <header className={`nav ${scrolled ? 'nav--scrolled' : ''}`}>
       <nav className="nav__inner" aria-label="Main">
         <a className="nav__brand" href="#top">
-          <Logo size={26} animated />
+          <Logo size={26} />
           <span>{PRODUCT.name}</span>
           <span className="nav__ver">v{PRODUCT.version}</span>
         </a>

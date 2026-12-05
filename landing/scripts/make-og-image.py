@@ -91,8 +91,10 @@ def main():
 
     pad = 74
 
-    # Accent rule — the same green the app uses for its connected state.
-    d.rectangle([pad, 92, pad + 74, 97], fill=ACCENT)
+    project_root = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+    with Image.open(os.path.join(project_root, "build", "icon.png")) as icon:
+        mark = icon.resize((72, 72), Image.Resampling.LANCZOS)
+        img.paste(mark, (pad, 50), mark)
 
     # Wordmark. Two weights so "Spy" carries the emphasis, matching the
     # gradient treatment the hero headline uses on its payoff word.

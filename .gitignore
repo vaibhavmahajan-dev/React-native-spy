@@ -19,3 +19,8 @@ dist
 # OS cruft
 .DS_Store
 ref/
+
+# Local environment files may contain credentials.
+.env
+.env.*
+!.env.example

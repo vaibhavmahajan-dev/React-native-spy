@@ -6,8 +6,8 @@ restates the product name, tagline and panel list, all of which live in the
 README and landing/src/data/content.js. Generating it keeps the banner honest
 when the copy changes, and keeps the repo free of an image nobody can rebuild.
 
-This is a brand banner, deliberately NOT a fake screenshot. It draws the real
-logo geometry and the real panel names; it does not invent UI that looks like a
+This is a brand banner, deliberately NOT a fake screenshot. It uses the app icon
+and the real panel names; it does not invent UI that looks like a
 capture of the running app. For an actual screenshot, capture one.
 
 Usage:
@@ -79,57 +79,9 @@ def load(candidates, size, bold=False):
 
 
 def draw_logo(size):
-    """The brand mark: a signal trace seen through a lens.
-
-    Geometry is transcribed from the 32-unit viewBox in
-    src/renderer/components/rnspy-devtools/Logo.jsx — change both together.
-
-    Drawn at 4x and downsampled, because Pillow has no anti-aliasing on shape
-    primitives; at 1x the lens ring and the trace come out visibly stepped.
-    """
-    ss = 4
-    s = size * ss
-    img = Image.new("RGBA", (s, s), (0, 0, 0, 0))
-    d = ImageDraw.Draw(img)
-    u = s / 32.0  # one viewBox unit, in supersampled pixels
-
-    def w(units):
-        return max(1, round(units * u))
-
-    # Badge.
-    d.rounded_rectangle([1 * u, 1 * u, 31 * u, 31 * u], radius=9 * u, fill=PURPLE)
-
-    # Rim light. Pillow grows an outline inward from the bounding box, while SVG
-    # centres a stroke on the path — so the bbox here is the SVG stroke's OUTER
-    # edge (1.75 - 1.5/2 = 1.0), which lands the ink in the same place.
-    d.rounded_rectangle(
-        [1 * u, 1 * u, 31 * u, 31 * u],
-        radius=9 * u,
-        outline=(255, 255, 255, 36),
-        width=w(1.5),
-    )
-
-    # Lens. Same inward-outline correction: r=8.25 with a 2.25 stroke spans
-    # 7.125..9.375, so the bbox radius is 9.375.
-    cx = cy = 16 * u
-    r_out = (8.25 + 2.25 / 2) * u
-    d.ellipse([cx - r_out, cy - r_out, cx + r_out, cy + r_out], fill=BG)
-    d.ellipse(
-        [cx - r_out, cy - r_out, cx + r_out, cy + r_out],
-        outline=(255, 255, 255, 255),
-        width=w(2.25),
-    )
-
-    # Waveform. joint="curve" rounds the interior joints; Pillow has no
-    # stroke-linecap, so the two endpoints get an explicit dot each.
-    pts = [(10.3, 16), (12.2, 16), (13.7, 11.7), (15.4, 20), (17.3, 13.8), (19, 16), (21.7, 16)]
-    px = [(x * u, y * u) for x, y in pts]
-    d.line(px, fill=ACCENT, width=w(2), joint="curve")
-    cap = u  # half of the 2-unit stroke
-    for x, y in (px[0], px[-1]):
-        d.ellipse([x - cap, y - cap, x + cap, y + cap], fill=ACCENT)
-
-    return img.resize((size, size), Image.LANCZOS)
+    path = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "build", "icon.png")
+    with Image.open(path) as icon:
+        return icon.resize((size, size), Image.Resampling.LANCZOS)
 
 
 def draw_grid(d):

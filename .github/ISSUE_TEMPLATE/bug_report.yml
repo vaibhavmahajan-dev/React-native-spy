@@ -5,12 +5,9 @@ body:
   - type: markdown
     attributes:
       value: |
-        Thanks for the report. The two things that most often decide whether a bug
-        is fixable are your OS with app version, and whether it reproduces in a
-        fresh React Native project.
-
-        Found a security problem? Do not file it here — see
-        [SECURITY.md](https://github.com/Vaibhav-S-Mahajan/React-native-spy/blob/main/SECURITY.md).
+        Include your operating system, app version, and steps to reproduce.
+        Report security problems privately as described in
+        [SECURITY.md](https://github.com/vaibhavmahajan-dev/React-native-spy/blob/main/SECURITY.md).
 
   - type: textarea
     id: what-happened
@@ -63,8 +60,8 @@ body:
     attributes:
       label: Does it reproduce in a fresh React Native project?
       options:
-        - Yes
-        - "No — only in my existing project"
+        - "Yes"
+        - "No, only in my existing project"
         - Have not tried
     validations:
       required: true
@@ -74,6 +71,7 @@ body:
     attributes:
       label: Logs
       description: >
-        The in-app Logs panel and the renderer window's DevTools console are both
-        good sources. Redact any tokens or request bodies before pasting.
+        Use the in-app Logs panel or the renderer DevTools console. Remove
+        tokens, cookies, request and response bodies, and personal information
+        from any logs, recordings, or screenshots you share.
       render: text

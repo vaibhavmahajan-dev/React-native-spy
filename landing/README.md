@@ -5,12 +5,12 @@ React 18 + Vite, no CSS framework, no animation library. Deployed to GitHub Page
 by [.github/workflows/pages.yml](../.github/workflows/pages.yml) on every push to
 `main` that touches this folder.
 
-Live at <https://vaibhav-s-mahajan.github.io/React-native-spy/>.
+Live at <https://vaibhavmahajan-dev.github.io/React-native-spy/>.
 
 ## Run it
 
 ```bash
-npm install
+npm ci
 npm run dev        # http://localhost:5180
 npm run build      # → dist/, prerendered
 npm run preview    # serve the production build

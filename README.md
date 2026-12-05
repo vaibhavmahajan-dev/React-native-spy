@@ -4,12 +4,12 @@
 
 <p align="center">
   <a href="./LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-22c55e"></a>
-  <a href="https://github.com/Vaibhav-S-Mahajan/React-native-spy/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/Vaibhav-S-Mahajan/React-native-spy?color=a78bfa"></a>
-  <a href="https://github.com/Vaibhav-S-Mahajan/React-native-spy/actions/workflows/ci.yml"><img alt="CI status" src="https://github.com/Vaibhav-S-Mahajan/React-native-spy/actions/workflows/ci.yml/badge.svg"></a>
+  <a href="https://github.com/vaibhavmahajan-dev/React-native-spy/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/vaibhavmahajan-dev/React-native-spy?color=a78bfa"></a>
+  <a href="https://github.com/vaibhavmahajan-dev/React-native-spy/actions/workflows/ci.yml"><img alt="CI status" src="https://github.com/vaibhavmahajan-dev/React-native-spy/actions/workflows/ci.yml/badge.svg"></a>
   <img alt="Platforms: macOS, Windows, Linux" src="https://img.shields.io/badge/platforms-macOS%20%7C%20Windows%20%7C%20Linux-6c6c76">
 </p>
 
-**React Native Spy** is a lightweight Electron remote debugger for React Native.
+**React Native Spy** is an open-source Electron debugger for React Native.
 Console logs, HTTP traffic, live WebSocket frames, device storage and
 WatermelonDB — across multiple devices at once, with no Metro dependency and
 nothing added to your `package.json`.
@@ -87,7 +87,7 @@ bucketed into its own tab.
 ## Install
 
 Grab a build for your platform from the
-[latest release](https://github.com/Vaibhav-S-Mahajan/React-native-spy/releases/latest):
+[latest release](https://github.com/vaibhavmahajan-dev/React-native-spy/releases/latest):
 `.dmg` for macOS (Apple Silicon or Intel), `.exe` for Windows, `.AppImage` for
 Linux.
 
@@ -97,8 +97,12 @@ anyway" in the SmartScreen dialog.
 
 ## Quick start
 
+To run from source, install Node.js 22.12 or later. CI uses Node.js 24 LTS.
+
 ```bash
-npm install
+git clone https://github.com/vaibhavmahajan-dev/React-native-spy.git
+cd React-native-spy
+npm ci
 npm run dev
 ```
 
@@ -136,8 +140,9 @@ and the client connects directly to it. Metro is only involved if you want
 reports your LAN IPv4, preferring `192.168.*`, `10.*` and `172.16-31.*`. Device
 and desktop just need to share a network.
 
-**What happens to my data?** Nothing leaves your machine. There is no backend and
-no telemetry.
+**What happens to my data?** Debug data travels between the connected device and
+the desktop over your development network. The app has no telemetry backend.
+Update checks contact GitHub Releases.
 
 ## Documentation
 
@@ -171,11 +176,13 @@ no telemetry.
 
 ## Contributing
 
-Bug reports, features and pull requests are all welcome. Start with
-[CONTRIBUTING.md](./CONTRIBUTING.md) — it covers the dev setup, the two commands
-CI runs, and how the code is organised. By participating you agree to the
-[Code of Conduct](./CODE_OF_CONDUCT.md).
+Bug reports, feature requests, and pull requests are welcome. See the
+[contributing guide](./CONTRIBUTING.md) for fork setup and build checks, and
+the [Code of Conduct](./CODE_OF_CONDUCT.md) for community standards.
+Report vulnerabilities privately using the [security policy](./SECURITY.md).
 
 ## License
 
-[MIT](./LICENSE) © Vaibhav Mahajan
+[MIT License](./LICENSE) © Vaibhav Mahajan. Third-party dependencies retain
+their respective licenses. Desktop builds include the project license and
+notices for dependencies bundled into the renderer.

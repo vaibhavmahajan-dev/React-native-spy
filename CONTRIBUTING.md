@@ -1,17 +1,23 @@
 # Contributing to React Native Spy
 
-Thanks for helping out. This is a small project, so the process is light.
+Bug fixes, docs improvements, and new features are welcome. For larger changes,
+[open an issue](https://github.com/vaibhavmahajan-dev/React-native-spy/issues/new/choose)
+to discuss the proposal first. Please follow the [Code of Conduct](./CODE_OF_CONDUCT.md).
 
 ## Getting set up
 
+Fork the repository on GitHub and replace `YOUR-USERNAME` with your GitHub username.
+Use Node.js 24 LTS (`nvm use` if you have nvm) to match CI.
+
 ```bash
-git clone https://github.com/Vaibhav-S-Mahajan/React-native-spy.git
+git clone https://github.com/YOUR-USERNAME/React-native-spy.git
 cd React-native-spy
-npm install
+git switch -c fix/describe-your-change
+npm ci
 npm run dev
 ```
 
-Node 20 or newer. `npm run dev` opens the Electron app with hot reload for the
+`npm run dev` opens the Electron app with hot reload for the
 renderer. To try your change against a real app, follow
 [docs/getting-started.md](./docs/getting-started.md) to connect a React Native
 project to it.
@@ -20,24 +26,22 @@ The landing page is a separate Vite app in [landing/](./landing):
 
 ```bash
 cd landing
-npm install
+npm ci
 npm run dev
 ```
 
 ## Before you open a pull request
 
-Run the same two commands CI runs:
+For desktop changes, compile the Electron app and create an unpacked bundle for
+your current platform:
 
 ```bash
-npm run build
 npm run build:unpack
 ```
 
-The first catches renderer, preload and main build errors. The second catches
-`electron-builder` config breakage without producing installers. There is no
-test suite yet — if you are adding logic that is worth testing, say so in the PR
-and we will figure out the right harness together rather than bolting one on
-halfway.
+For landing-page changes, run `npm run build` from `landing/` after installing
+its dependencies. CI checks the desktop packages on macOS, Windows, and Linux
+and builds the landing page for pull requests.
 
 ## How the code is laid out
 
@@ -78,16 +82,15 @@ Commits use [Conventional Commits](https://www.conventionalcommits.org/):
 `feat(network): ...`, `fix(console): ...`, `docs: ...`, `chore: ...`.
 
 Keep the PR description focused on what changed and how you verified it. If the
-change is visual, a screenshot saves a lot of back-and-forth. Please open an
-issue first for anything large or architectural — it is much cheaper to disagree
-about an approach before the code exists.
+change is visual, include a screenshot. Push your branch to your fork, then open
+a pull request against `main` and link any related issue.
 
 ## Reporting bugs
 
-Use the issue templates. The two things that most often decide whether a bug is
-fixable are your OS with app version, and whether you can reproduce it in a
-fresh RN project. The in-app Logs panel and the DevTools console for the
-renderer window are both good sources of detail.
+Use the [bug report form](https://github.com/vaibhavmahajan-dev/React-native-spy/issues/new?template=bug_report.yml).
+Include your OS, app version, and whether the problem reproduces in a fresh
+React Native project. Remove credentials, application data, and personal
+information from any logs or screenshots you share.
 
 ## Security
 

@@ -30,7 +30,9 @@ const COLUMNS = [
     links: [
       { label: 'Architecture', href: `${PRODUCT.repo}/blob/main/docs/architecture.md` },
       { label: 'Troubleshooting', href: `${PRODUCT.repo}/blob/main/docs/troubleshooting.md` },
+      { label: 'Contribute', href: `${PRODUCT.repo}/blob/main/CONTRIBUTING.md` },
       { label: 'Report an issue', href: `${PRODUCT.repo}/issues` },
+      { label: 'MIT license', href: `${PRODUCT.repo}/blob/main/LICENSE` },
       { label: 'Releases', href: `${PRODUCT.repo}/releases` }
     ]
   }

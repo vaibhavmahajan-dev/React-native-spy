@@ -1,6 +1,5 @@
 <!--
-Thanks for the PR. Keep this short — what changed and how you know it works.
-For anything large or architectural, please open an issue first.
+Link the related issue and include screenshots for visible changes.
 -->
 
 ## What changed
@@ -9,8 +8,5 @@ For anything large or architectural, please open an issue first.
 
 ## How it was verified
 
-- [ ] `npm run build` passes
-- [ ] `npm run build:unpack` passes
-- [ ] Tried it against a real React Native app
-
-<!-- Screenshots help a lot for visual changes. -->
+<!-- List the checks you ran. Include a local build for the area you changed
+and describe what you tried in a React Native app if the integration changed. -->

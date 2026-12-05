@@ -86,10 +86,6 @@
   --overlay: rgba(4, 5, 16, 0.72);
   --overlay-soft: rgba(4, 5, 16, 0.58);
 
-  --logo-body: #6d7cff;
-  --logo-outline: #eef0f6;
-  --logo-lens-bg: #08090f;
-  --logo-lens-ring: #4ade9f;
 
   --radius-sm: 5px;
   --radius-md: 7px;
@@ -166,10 +162,6 @@
   --overlay: rgba(0, 0, 0, 0.8);
   --overlay-soft: rgba(0, 0, 0, 0.65);
 
-  --logo-body: #00ff66;
-  --logo-outline: #001a08;
-  --logo-lens-bg: #000000;
-  --logo-lens-ring: #52ff8f;
 
   /* Mono chrome + hard square edges */
   --font-ui: ui-monospace, 'SF Mono', 'JetBrains Mono', 'Fira Code', Menlo, Consolas, monospace;
@@ -247,10 +239,6 @@
   --overlay: rgba(8, 4, 30, 0.72);
   --overlay-soft: rgba(8, 4, 30, 0.55);
 
-  --logo-body: #a78bfa;
-  --logo-outline: #f1f0ff;
-  --logo-lens-bg: #0a0b14;
-  --logo-lens-ring: #4fe8c0;
 
   --radius-sm: 6px;
   --radius-md: 9px;
@@ -330,10 +318,6 @@
   --overlay: rgba(38, 34, 28, 0.42);
   --overlay-soft: rgba(38, 34, 28, 0.3);
 
-  --logo-body: #1f7a45;
-  --logo-outline: #ffffff;
-  --logo-lens-bg: #fffefc;
-  --logo-lens-ring: #176035;
 
   --radius-sm: 4px;
   --radius-md: 6px;
@@ -410,10 +394,6 @@
   --overlay: rgba(0, 0, 0, 0.75);
   --overlay-soft: rgba(0, 0, 0, 0.6);
 
-  --logo-body: #ff2e97;
-  --logo-outline: #fbfbfe;
-  --logo-lens-bg: #0b0b0f;
-  --logo-lens-ring: #b6ff3d;
 
   /* Hard edges, hard shadows */
   --radius-sm: 0px;
@@ -495,10 +475,6 @@
   --overlay: rgba(10, 8, 6, 0.72);
   --overlay-soft: rgba(10, 8, 6, 0.55);
 
-  --logo-body: #d97757;
-  --logo-outline: #f5f2ec;
-  --logo-lens-bg: #0f0e0d;
-  --logo-lens-ring: #7dd87d;
 
   --radius-sm: 5px;
   --radius-md: 8px;
@@ -574,10 +550,6 @@
   --overlay: rgba(0, 0, 0, 0.78);
   --overlay-soft: rgba(0, 0, 0, 0.6);
 
-  --logo-body: #ffffff;
-  --logo-outline: #ffffff;
-  --logo-lens-bg: #000000;
-  --logo-lens-ring: #ffffff;
 
   --radius-sm: 4px;
   --radius-md: 7px;
@@ -652,10 +624,6 @@
   --overlay: rgba(255, 255, 255, 0.78);
   --overlay-soft: rgba(255, 255, 255, 0.6);
 
-  --logo-body: #000000;
-  --logo-outline: #000000;
-  --logo-lens-bg: #ffffff;
-  --logo-lens-ring: #000000;
 
   --radius-sm: 4px;
   --radius-md: 7px;
@@ -731,10 +699,6 @@
   --overlay: rgba(0, 0, 0, 0.72);
   --overlay-soft: rgba(0, 0, 0, 0.55);
 
-  --logo-body: #FF6B6B;
-  --logo-outline: #000000;
-  --logo-lens-bg: #FFFDF5;
-  --logo-lens-ring: #000000;
 
   --font-ui: 'Space Grotesk', -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif;
 
@@ -814,10 +778,6 @@
   --overlay: rgba(0, 0, 0, 0.5);
   --overlay-soft: rgba(0, 0, 0, 0.38);
 
-  --logo-body: #0e639c;
-  --logo-outline: #cccccc;
-  --logo-lens-bg: #1e1e1e;
-  --logo-lens-ring: #89d185;
 
   --radius-sm: 2px;
   --radius-md: 3px;
