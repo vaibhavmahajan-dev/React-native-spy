@@ -146,6 +146,8 @@ Update checks contact GitHub Releases.
 
 ## Documentation
 
+- [How to debug WebSocket traffic on a physical device](https://vaibhavmahajan-dev.github.io/React-native-spy/#debug-websocket-traffic)
+
 - [Getting Started](./docs/getting-started.md) — install, run, connect your app, build a release
 - [Features Walkthrough](./docs/features.md) — all seven panels, device tabs, multi-device
 - [Client SDK](./docs/client-sdk.md) — how the snippet works and how to embed it

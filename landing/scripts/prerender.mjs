@@ -79,7 +79,7 @@ function headTags({ SITE, PRODUCT, jsonLd }) {
   const title = 'React Native Spy — Remote Debugger for React Native'
   const description = PRODUCT.description
   const imageAlt =
-    'The React Native Spy debugger window showing the Network, Console and WebSocket panels'
+    'React Native Spy remote debugger with Network, WebSocket, Console, Storage, WatermelonDB and Logs'
 
   const lines = [
     `<link rel="canonical" href="${SITE.url}" />`,
@@ -112,7 +112,10 @@ function headTags({ SITE, PRODUCT, jsonLd }) {
 }
 
 function robotsTxt(SITE) {
-  return `User-agent: *
+  return `User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: *
 Allow: /
 
 Sitemap: ${SITE.origin}${SITE.base}sitemap.xml

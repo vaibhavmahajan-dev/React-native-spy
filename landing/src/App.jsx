@@ -9,6 +9,7 @@ import Hero from './components/Hero'
 import Problem from './components/Problem'
 import Features from './components/Features'
 import Setup from './components/Setup'
+import WebSocketGuide from './components/WebSocketGuide'
 import Compare from './components/Compare'
 import Protocol from './components/Protocol'
 import Extras from './components/Extras'
@@ -29,6 +30,7 @@ export default function App() {
         <Problem />
         <Features />
         <Setup />
+        <WebSocketGuide />
         <Compare />
         <Protocol />
         <Extras />
